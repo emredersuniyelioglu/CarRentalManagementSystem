@@ -67,8 +67,6 @@ public abstract class Vehicle implements Discountable, Comparable<Vehicle>, Seri
 
 	/**
 	 * Returns the vehicle id.
-	 *
-	 * @return the vehicle id
 	 */
 	public int getVehicleId() {
 		return vehicleId;
@@ -76,8 +74,6 @@ public abstract class Vehicle implements Discountable, Comparable<Vehicle>, Seri
 
 	/**
 	 * Returns the brand.
-	 *
-	 * @return the brand
 	 */
 	public String getBrand() {
 		return brand;
@@ -85,9 +81,8 @@ public abstract class Vehicle implements Discountable, Comparable<Vehicle>, Seri
 
 	/**
 	 * Tells whether the vehicle can be rented now.
-	 *
-	 * @return true if the vehicle is available
 	 */
+	
 	public boolean isAvailable() {
 		return isAvailable;
 	}
@@ -112,6 +107,7 @@ public abstract class Vehicle implements Discountable, Comparable<Vehicle>, Seri
 	/**
 	 * Two vehicles are equal if their ids are the same.
 	 */
+	
 	@Override
 	public boolean equals(Object obj) {
 		if (!(obj instanceof Vehicle))
@@ -129,6 +125,7 @@ public abstract class Vehicle implements Discountable, Comparable<Vehicle>, Seri
 	 * Returns the vehicle information. The type name is read from the VehicleInfo
 	 * annotation of the subclass.
 	 */
+	
 	@Override
 	public String toString() {
 		VehicleInfo info = getClass().getAnnotation(VehicleInfo.class);
