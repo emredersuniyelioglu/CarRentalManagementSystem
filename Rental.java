@@ -22,11 +22,6 @@ public class Rental implements Serializable {
 	/**
 	 * Creates a rental.
 	 *
-	 * @param rentalId   the id
-	 * @param customer   the customer
-	 * @param vehicle    the rented vehicle
-	 * @param rentalDays the number of days
-	 * @throws RentalException if the number of days is invalid
 	 */
 	public Rental(int rentalId, Customer customer, Vehicle vehicle, int rentalDays) throws RentalException {
 		if (rentalDays <= 0)
@@ -61,18 +56,16 @@ public class Rental implements Serializable {
 
 	/**
 	 * Returns the rental id.
-	 *
-	 * @return the rental id
 	 */
+	
 	public int getRentalId() {
 		return rentalId;
 	}
 
 	/**
 	 * Returns the vehicle.
-	 *
-	 * @return the vehicle
 	 */
+	
 	public Vehicle getVehicle() {
 		return vehicle;
 	}
