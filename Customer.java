@@ -19,12 +19,9 @@ public class Customer implements Serializable {
 	/**
 	 * Creates a customer.
 	 *
-	 * @param customerId  the id
-	 * @param name        the full name
-	 * @param email       the email address
-	 * @param phoneNumber the phone number, only digits
 	 * @throws RentalException if one of the values is invalid
 	 */
+	
 	public Customer(int customerId, String name, String email, String phoneNumber) throws RentalException {
 		if (customerId <= 0)
 			throw new RentalException("ID must be greater than 0.");
@@ -43,17 +40,14 @@ public class Customer implements Serializable {
 
 	/**
 	 * Returns the customer id.
-	 *
-	 * @return the customer id
 	 */
+	
 	public int getCustomerId() {
 		return customerId;
 	}
 
 	/**
 	 * Returns the name.
-	 *
-	 * @return the name
 	 */
 	public String getName() {
 		return name;
