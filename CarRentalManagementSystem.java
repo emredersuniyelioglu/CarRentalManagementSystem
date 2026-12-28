@@ -35,7 +35,7 @@ public class CarRentalManagementSystem {
 	private Set<Integer> rentedVehicleIds = new HashSet<>();
 	private ArrayList<RentalListener> listeners = new ArrayList<>();
 
-	// ---------- custom event ----------
+	//  custom event 
 
 	/**
 	 * Registers a listener.
@@ -59,7 +59,7 @@ public class CarRentalManagementSystem {
 			listener.dataChanged(event);
 	}
 
-	// ---------- add ----------
+	// add 
 
 	/**
 	 * Adds a vehicle.
@@ -131,7 +131,7 @@ public class CarRentalManagementSystem {
 		throw new RentalException("There is no active rental with id " + rentalId + ".");
 	}
 
-	// ---------- search and delete ----------
+	//  search - delete 
 
 	/**
 	 * Searches a vehicle by id.
@@ -191,7 +191,7 @@ public class CarRentalManagementSystem {
 		return true;
 	}
 
-	// ---------- sort ----------
+	//  sort 
 
 	/**
 	 * Sorts the vehicles by daily price. It uses Vehicle.compareTo().
@@ -207,7 +207,7 @@ public class CarRentalManagementSystem {
 		vehicles.sort((v1, v2) -> v1.getBrand().compareToIgnoreCase(v2.getBrand()));
 	}
 
-	// ---------- calculation ----------
+	//  calculation 
 
 	/**
 	 * Calculates the total price of all rentals.
@@ -221,7 +221,7 @@ public class CarRentalManagementSystem {
 		return total;
 	}
 
-	// ---------- display ----------
+	//  display 
 
 	/**
 	 * Returns the information of all vehicles.
@@ -266,7 +266,7 @@ public class CarRentalManagementSystem {
 		return text;
 	}
 
-	// ---------- file ----------
+	// file 
 
 	/**
 	 * Saves all data to a serialized file.
