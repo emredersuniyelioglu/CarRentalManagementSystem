@@ -8,11 +8,6 @@ public class RentalException extends Exception {
 
 	private static final long serialVersionUID = 1L;
 
-	/**
-	 * Creates the exception.
-	 *
-	 * @param message the reason, it is shown to the user in the GUI
-	 */
 	public RentalException(String message) {
 		super(message);
 	}
